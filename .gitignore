@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: GPL-2.0-only
+
+# Local development and generated builds
+.DS_Store
+.vscode/
+.ufbt/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+*.o
+*.elf
+*.fap
+*.map
+*.log
+.env
+.env.*
+reference/
+private_outputs/
+original_trinity_dump/
+zeroflasher360/tests/device_bench/
+zeroflasher360/tests/bench/results/
+
+# Console images, keys and recovery state
+nand360/
+*.dump
+*.dmp
+*.raw
+*.img
+*.nand
+*.emmc
+*.bin
+*.ecc
+*.key
+*.key.txt
+*.pem
+*.zfs
+*.undo
+*.verified
+*.part
+*.write-verified
+*.write-reviewed
+write.pending
+[Cc][Pp][Uu][Kk][Ee][Yy]*.txt
+[Dd][Vv][Dd][Kk][Ee][Yy]*.txt
+[Ff]use*.txt
